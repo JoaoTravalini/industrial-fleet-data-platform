@@ -1,0 +1,77 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+pip-wheel-metadata/
+*.egg-info/
+
+# Java, Spark, and JVM tooling
+target/
+.gradle/
+*.class
+*.jar
+*.war
+*.ear
+
+# Local Docker and service state
+docker-compose.override.yml
+*.local.yml
+kafka_data/
+zookeeper_data/
+
+# Runtime data lake outputs
+data/bronze/
+data/silver/
+data/gold/
+data/checkpoints/
+data/tmp/
+data/streaming_tmp/
+spark-warehouse/
+metastore_db/
+
+# Keep intentional fixtures and reviewer evidence
+!data/sample/
+!data/sample/**
+!reports/
+!reports/**
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Logs and runtime files
+logs/
+*.log
+*.pid
+*.tmp
+*.temp
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+*.swp
+*.swo
